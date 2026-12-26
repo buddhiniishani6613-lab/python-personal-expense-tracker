@@ -11,7 +11,7 @@ A simple Python console application to manage personal expenses.
 - Handle invalid numeric input
 
 ## Technologies 
-- Python 3
+- Python
 - Lists and dictionaries
 - Functions
 - Loops and conditional statements
